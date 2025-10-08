@@ -25,6 +25,8 @@ Speaker, Author on Dev.to and Medium, Fullstack Developer with focus on Angular,
 
 ### Latest Posts
 <!-- BLOG-POST-LIST:START -->
+- [Mastering AI-Assisted Software Development: From Prompts to Production-Ready Code](https://dev.to/dimeloper/mastering-ai-assisted-software-development-from-prompts-to-production-ready-code-54n8)
+- [Using NgRx Signal Store for Scalable State Management in Angular](https://dev.to/dimeloper/using-ngrx-signal-store-for-scalable-state-management-in-angular-2ne5)
 - [CSS techniques every developer should know in 2025](https://dev.to/dimeloper/css-techniques-every-developer-should-know-in-2025-30p9)
 - [Building Accessible Web Applications: A Practical Guide for EAA Compliance](https://dev.to/dimeloper/building-accessible-web-applications-a-practical-guide-for-eaa-compliance-302)
 - [Angular 19: Updating our projects and harnessing its latest features](https://dev.to/dimeloper/angular-19-updating-our-projects-and-harnessing-its-latest-features-3ppm)
