@@ -1,4 +1,4 @@
-![Repository Banner](banner.png)
+![Dimitris Kyriakakis speaking at JSNation 2024. Technical lead, full-stack developer, speaker and co-author of Spring Boot and Angular](banner.png)
 
 [![](https://komarev.com/ghpvc/?username=dimeloper&color=blue&label=Profile%20Views)](https://github.com/dimeloper/dimeloper)
 [![](https://img.shields.io/github/followers/dimeloper?label=GitHub%20Followers)](https://github.com/dimeloper)
