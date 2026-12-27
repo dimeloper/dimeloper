@@ -5,7 +5,7 @@
 
 # Hi! 👋 I'm Dimitris or [Dimeloper](https://www.dimeloper.com) 💻.
 
-Full-stack developer, speaker and co-author of [Spring Boot and Angular, second edition](https://www.packtpub.com/en-us/product/spring-boot-and-angular-9781806114009) (Packt). I work with Angular, Next.js, Spring Boot and Expo, and write about it on [dimeloper.com](https://www.dimeloper.com/blog/) and [DEV](https://dev.to/dimeloper).
+Technical lead at ZEAL in Hamburg, full-stack developer, speaker and co-author of [Spring Boot and Angular, second edition](https://www.packtpub.com/en-us/product/spring-boot-and-angular-9781806114009) (Packt). I work with Angular, Next.js, Spring Boot and Expo, and write about it on [dimeloper.com](https://www.dimeloper.com/blog/) and [DEV](https://dev.to/dimeloper).
 
 <!-- Socials -->
 <a href="https://x.com/dimeloper"><img src="https://cdn.worldvectorlogo.com/logos/twitter-6.svg" title="Twitter" alt="Dimeloper Twitter profile" width="40"/></a>
