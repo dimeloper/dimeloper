@@ -31,7 +31,7 @@ For developers:
 - [Overhead](https://github.com/dimeloper/overhead): shows memory and CPU per project in the menu bar. Free and open source.
 - [Hindbrain](https://hindbrain.sh): turns your AI sessions into a project brief that stays current. In beta.
 
-For everyone else: [Postcue](https://getpostcue.com), [BabyPath](https://babypath.ai), BabyTrack+, Clappie and ToDev, all on [my apps page](https://www.dimeloper.com/apps/).
+For everyone else: [Postcue](https://getpostcue.com), [BabyPath](https://babypath.ai), [BabyTrack+](https://babytrack.plus), [Clappie](https://getclappie.com) and [ToDev](https://www.todev.app), all on [my apps page](https://www.dimeloper.com/apps/).
 
 ### Open Source
 
