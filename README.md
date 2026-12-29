@@ -12,8 +12,8 @@ Technical lead at ZEAL in Hamburg, full-stack developer, speaker and co-author o
 &ensp;<a href="https://www.youtube.com/@Dimeloper"><img src="https://cdn.worldvectorlogo.com/logos/youtube-icon-5.svg" title="YouTube" alt="Dimeloper YouTube profile" width="40"/></a>
 &ensp;<a href="https://www.linkedin.com/in/kiriakakis/"><img src="https://cdn.worldvectorlogo.com/logos/linkedin-icon-2.svg" title="Linkedin" alt="Dimitris Kyriakakis Linkedin account" width="30"/></a>
 &ensp;<a href="https://www.instagram.com/dimeloper_"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Dimeloper's Instagram profile" width="30" /></a>
-&ensp;<a href="https://dev.to/dimeloper"><img src="https://cdn.worldvectorlogo.com/logos/devto.svg" title="DEV" alt="Dimeloper Dev.to profile" width="30"/></a>
-&ensp;<a href="https://github.com/dimeloper"><img src="https://cdn.worldvectorlogo.com/logos/github-icon-1.svg" title="GitHub" alt="Dimeloper GitHub profile" width="30"/></a>
+&ensp;<a href="https://dev.to/dimeloper"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/devto-light.svg"><img src="https://cdn.worldvectorlogo.com/logos/devto.svg" title="DEV" alt="Dimeloper Dev.to profile" width="30"/></picture></a>
+&ensp;<a href="https://github.com/dimeloper"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/github-light.svg"><img src="https://cdn.worldvectorlogo.com/logos/github-icon-1.svg" title="GitHub" alt="Dimeloper GitHub profile" width="30"/></picture></a>
 <br>
 
 ### Let's Connect 🔗
